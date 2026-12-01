@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-30T05:05:22.784544Z",
+  "generated": "2026-12-01T05:05:46.912240Z",
   "site": {},
   "linksGenerated": true,
   "characters": [
@@ -1089,17 +1089,34 @@
     {
       "name": "StillIssue",
       "class": "Sorceress",
-      "level": 59,
-      "latestSnapshot": "fd7b2c50",
-      "snapshotCount": 6,
+      "level": 66,
+      "latestSnapshot": "f6a8935d",
+      "snapshotCount": 7,
       "milestoneCount": 1,
-      "lastUpdated": "2026-11-30T05:05:22.775223Z",
+      "lastUpdated": "2026-12-01T05:05:46.901256Z",
       "tags": [
         "Sorc",
         "HC",
         "story"
       ],
       "snapshotLinks": [
+        {
+          "label": "2026-12-01T05:05:46.901256Z",
+          "key": "f6a8935d",
+          "timestamp": "2026-12-01T05:05:46.901256Z",
+          "id": "f6a8935d",
+          "title": null,
+          "tags": [
+            "Sorc",
+            "HC"
+          ],
+          "automatic": true,
+          "story": false,
+          "guide": null,
+          "favorite": false,
+          "url": "character.html?c=StillIssue&t=f6a8935d",
+          "canonicalUrl": "character.html?c=StillIssue&t=2026-12-01T05%3A05%3A46.901256Z"
+        },
         {
           "label": "2026-11-30T05:05:22.775223Z",
           "key": "fd7b2c50",
