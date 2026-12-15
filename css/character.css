@@ -1633,3 +1633,105 @@ img {
   margin-left: 10px;
   position: relative;
 }
+
+body {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 25px 98px;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  pointer-events: none;
+  background:
+    url("../img/border-top-left.gif") left top no-repeat,
+    url("../img/border-top-right.gif") right top no-repeat,
+    url("../img/border-bottom-left.gif") left bottom no-repeat,
+    url("../img/border-bottom-right.gif") right bottom no-repeat,
+    url("../img/border-top-mid.gif") left top repeat-x,
+    url("../img/border-bottom.gif") left bottom repeat-x,
+    url("../img/border-left.gif") left top repeat-y,
+    url("../img/border-right.gif") right top repeat-y;
+}
+
+#header,
+#snaps,
+#main {
+  background:
+    url("../img/small-border-top-left.gif") left top no-repeat,
+    url("../img/small-border-top-right.gif") right top no-repeat,
+    url("../img/small-border-top.gif") left top repeat-x,
+    url("../img/small-border-bottom.gif") left bottom repeat-x,
+    url("../img/small-border-left.gif") left top repeat-y,
+    url("../img/small-border-right.gif") right top repeat-y,
+    linear-gradient(160deg, #1b1b1b, #0c0c0c);
+}
+
+#header {
+  flex: 0 0 auto;
+  padding: 20px 28px 15px;
+  border: 0;
+}
+
+#container {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+  padding: 12px 0 0;
+  gap: 16px;
+}
+
+#snaps {
+  flex: 0 0 320px;
+  min-height: 0;
+  padding: 25px 26px 20px;
+  border: 0;
+}
+
+#main {
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  margin: 0;
+  padding: 23px 21px 16px;
+}
+
+@media (max-width: 880px) {
+  #header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 24px 15px;
+  }
+
+  #header #snapshotHeaderTitle {
+    flex: 1 1 100%;
+    padding: 0;
+  }
+
+  #header #snapshotFavoriteBadge,
+  #header #storyNav {
+    margin: 0;
+    padding-right: 0;
+  }
+
+  #container {
+    flex-direction: column;
+  }
+
+  #snaps {
+    flex: 0 1 auto;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    max-height: 35%;
+  }
+
+  #main {
+    flex: 1 1 0;
+  }
+}
