@@ -34,13 +34,46 @@
     }
 
     .wrap {
+      position: relative;
       max-width: 1200px;
       margin: 0 auto;
-      padding: 24px;
+      padding: 30px 26px 100px;
+      min-height: 100vh;
+    }
+
+    .wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        url("img/border-top-left.gif") left top no-repeat,
+        url("img/border-top-right.gif") right top no-repeat,
+        url("img/border-bottom-left.gif") left bottom no-repeat,
+        url("img/border-bottom-right.gif") right bottom no-repeat,
+        url("img/border-top-mid.gif") left top repeat-x,
+        url("img/border-bottom.gif") left bottom repeat-x,
+        url("img/border-left.gif") left top repeat-y,
+        url("img/border-right.gif") right top repeat-y;
+    }
+
+    .hero,
+    .char-card {
+      background:
+        url("img/small-border-top-left.gif") left top no-repeat,
+        url("img/small-border-top-right.gif") right top no-repeat,
+        url("img/small-border-top.gif") left top repeat-x,
+        url("img/small-border-bottom.gif") left bottom repeat-x,
+        url("img/small-border-left.gif") left top repeat-y,
+        url("img/small-border-right.gif") right top repeat-y,
+        linear-gradient(155deg, rgba(24, 24, 24, 0.96), rgba(10, 10, 10, 0.96));
+      box-shadow: 0 10px 24px var(--shadow);
     }
 
     .hero {
       margin-bottom: 16px;
+      padding: 24px 30px 20px;
     }
 
     .hero h1 {
@@ -80,7 +113,7 @@
 
     input[type="search"] {
       flex: 1;
-      min-width: 220px;
+      min-width: min(220px, 100%);
       background: rgba(16, 16, 16, 0.95);
       border: 1px solid var(--line);
       color: var(--ink);
@@ -100,11 +133,8 @@
     }
 
     .char-card {
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      background: linear-gradient(155deg, rgba(24, 24, 24, 0.96), rgba(10, 10, 10, 0.96));
+      padding: 13px 21px 8px 20px;
       margin-bottom: 14px;
-      box-shadow: 0 10px 24px var(--shadow);
       overflow: hidden;
     }
 
