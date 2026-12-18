@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-17T05:04:00.413080Z",
+  "generated": "2026-12-18T05:03:57.527738Z",
   "site": {},
   "linksGenerated": true,
   "characters": [
@@ -39,16 +39,33 @@
     {
       "name": "criesinhardqord",
       "class": "Sorceress",
-      "level": 36,
-      "latestSnapshot": "579d4e64",
-      "snapshotCount": 6,
+      "level": 44,
+      "latestSnapshot": "cf2a6f1d",
+      "snapshotCount": 7,
       "milestoneCount": 1,
-      "lastUpdated": "2026-12-17T05:03:57.776092Z",
+      "lastUpdated": "2026-12-18T05:03:49.424141Z",
       "tags": [
         "Sorc",
         "HC"
       ],
       "snapshotLinks": [
+        {
+          "label": "2026-12-18T05:03:49.424141Z",
+          "key": "cf2a6f1d",
+          "timestamp": "2026-12-18T05:03:49.424141Z",
+          "id": "cf2a6f1d",
+          "title": null,
+          "tags": [
+            "Sorc",
+            "HC"
+          ],
+          "automatic": true,
+          "story": false,
+          "guide": null,
+          "favorite": false,
+          "url": "character.html?c=criesinhardqord&t=cf2a6f1d",
+          "canonicalUrl": "character.html?c=criesinhardqord&t=2026-12-18T05%3A03%3A49.424141Z"
+        },
         {
           "label": "2026-12-17T05:03:57.776092Z",
           "key": "579d4e64",
